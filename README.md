@@ -32,7 +32,7 @@ The 88 MAT and six CSV files in the original archive are unchanged. See the [rep
 | 05 / 06 | Shared-model parameter changes, 300 and 200 settings |
 | 07 | 343-point tuning grid |
 | 08 / 09 | Ten seeds × 200 trials with fixed normalization, and a separate trial-normalized sensitivity proxy |
-| 10 / 11 | Surge spectra and command variation |
+| 10 / 11 | Thrust and yaw-moment command spectra, and command variation |
 | 12 | UKF tuning and covariance conditioning |
 | 13 / 13b | Sequential and separate WAM-V sessions |
 
